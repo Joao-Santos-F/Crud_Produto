@@ -1,0 +1,29 @@
+{
+  "produtos": [
+    {
+      "nome": "Ryzen 9 9950X3D",
+      "preco": 4499,
+      "descricao": "Processador com socket AM5 e Cache 3D",
+      "quantidade": 50,
+      "imagem": "/src/assets/image.jpg",
+      "id": "eKnockv5Ocw"
+    },
+    {
+      "nome": "Ryzen 7 5700X3D",
+      "preco": 2345,
+      "descricao": "Processador com socket AM4 e cache 3D",
+      "quantidade": 67,
+      "imagem": "/src/assets/image.jpg",
+      "id": "7gZfvgkbarw"
+    },
+    {
+      "nome": "Ryzen 9 9950X3D2",
+      "preco": 6499,
+      "descricao": "Processador AMD com socket AM5 e Dual Cache 3D",
+      "quantidade": 67,
+      "imagem": "/src/assets/image.jpg",
+      "id": "5bQ1A2p8Rj8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

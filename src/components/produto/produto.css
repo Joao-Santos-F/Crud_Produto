@@ -1,0 +1,125 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(to bottom, #C084FC, #818CF8, #38BDF8);
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.titulo--cinza {
+    color: #FFF7ED;
+}
+
+.titulo--vermelho {
+    color: #FDE68A;
+}
+
+/* faz as setas dos inputs com numbers desaparecerem */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.input--dados {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.input--metade {
+    width: 50%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    color: white;
+    background-color: transparent;
+}
+
+.btn--cadastro {
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 1px solid;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn--cadastro:hover{
+    transition: 0.5s;
+    background-color: #C084FC;
+}
+
+.btn--cadastro:active{
+    transform: scale(0.97);
+}
+
+.btn--cancelar {
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 1px solid;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 150px;
+}
+
+.btn--cancelar:hover{
+    transition: 0.5s;
+    background-color: #C084FC;
+}
+
+.btn--cancelar:active{
+    transform: scale(0.97);
+}
+
+.produtos{
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 20px;
+    /* justify-content: center; */
+    margin-top: 30px;
+}
+
+.produto {
+    text-align: center;
+    width: 350px;
+    height: 30%;
+    background-color: transparent;
+    border: 2px solid #2E2D5F;
+    border-radius: 20px;
+    transition: box-shadow 0.5s ease;
+    margin-bottom: 10px;
+}
+
+.produto:hover {
+    box-shadow: 1px 1px 15px black;
+}
+
+.produto:focus{
+    outline: 2px solid #2E2D5F;
+}
+
+.produto > h2{
+    color: #9B6FD4;
+}
+
+.produto > p{
+    color: #B8A0FF;
+}
+
+.produto > img {
+    width: 300px;
+    height: 300px;
+}
